@@ -1,0 +1,21 @@
+; Location pack: the world of GlobalWar 0.4-Alpha (43 levels, its all.spawn and simulation) on the current game.
+; Spec: wiki\doc\addons\location_packs.md, wiki\doc\plugins\manifest.md
+
+[addon]
+id      = levels_0_4_alpha
+version = 0.1.0
+; a location pack: gamedata\ (with spawns\all.spawn) is mounted only while the pack is active
+type    = location
+; the pack ships Lua (gamedata\scripts\gw_location_pack_data.script - the level tables of this world)
+api_min = 0.1.0
+; the game releases the pack is made for: the launcher installs it only there
+game = Global-War-Dev
+
+[location]
+; raise it when all.spawn or the levels are rebuilt: saves with another save_compat do not load
+save_compat = 1
+; string ids: gamedata\configs\text\<rus|eng>\st_level_pack_levels_0_4_alpha.xml
+name        = st_level_pack_levels_0_4_alpha
+description = st_level_pack_levels_0_4_alpha_descr
+; texture without .dds: a loading screen of the pack (gamedata\textures\intro\)
+preview     = intro\intro_gw00_science_1
