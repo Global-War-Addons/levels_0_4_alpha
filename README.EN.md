@@ -71,3 +71,15 @@ The named leaders of 0.4-Alpha are replaced by the base leaders (`<faction>_sim_
 ## Saves
 
 `save_compat = 1`. If `all.spawn` or the levels are rebuilt so that old saves break, raise `save_compat` in `addon.ltx`.
+
+## Publishing the commits
+
+The pack is several repositories: the levels and `textures` (`gamedata\levels\*`, `gamedata\textures`, GitLab
+`great-war/level_packs/0.4-alpha_levels`), `gamedata` (GitLab) and the root of the pack (`addon.ltx`, `catalog\`,
+`.github\`, GitHub `Global-War-Addons/levels_0_4_alpha`). Sending the commits of all of them at once (Windows: Git
+Bash):
+
+```bash
+bash .github/push.sh           # submodules -> gamedata -> root (the root goes without submodules)
+bash .github/push.sh --check   # only check what is already pushed and what is left
+```
